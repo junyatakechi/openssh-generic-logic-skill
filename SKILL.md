@@ -2,7 +2,7 @@
 name: openssh-generic-logic-skill
 description: "文脈: OpenSSH の接続と認証。種類: 一般的な業務知識。使う場面: 名前で指名されたときだけ使い、会話の内容からは選ばない。"
 metadata:
-  skill-version: "0.1.0"
+  skill-version: "0.2.0"
   design-name: "人の判断を切り出すAgent Skillsの設計"
   design-version: "6.0.1"
   design-url: "https://app.notion.com/p/3eaf2fd6925e8102b86fee3b6b3dd5a3"
@@ -14,6 +14,8 @@ metadata:
 |---|---|---|---|---|
 | 受け付ける認証方式の確かめ方 | パスワードを聞かれずに `Permission denied` で断られたとき、サーバーがどの認証方式を受け付けているかをどう確かめるか | [auth-methods.md](references/auth-methods.md) | — | — |
 | Windows のサーバーの鍵の置き場 | Windows の OpenSSH サーバーに公開鍵を登録するとき、どのファイルに置き、権限をどうするか | [windows-server-keys.md](references/windows-server-keys.md) | — | — |
+| 接続できるかの確かめ方 | 別のPCへ SSH でつなげるかを答えるとき、何を実行して確かめ、通らなければどこを見るか | [connection-check.md](references/connection-check.md) | — | — |
+| Claude Desktop の SSH 接続 | Claude Desktop の Code タブに、別のPCへの SSH 接続を足すとき、誰が足し、何を入れ、相手のPCが Windows なら何を確かめるか | [claude-desktop-ssh.md](references/claude-desktop-ssh.md) | `connection-check.md` | — |
 
 # 手続きに使う道具
 
